@@ -428,25 +428,26 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr />
-      <Category />
-      <Try1>0</Try1>
+      <StartNr>6</StartNr>
+      <Category>muzi</Category>
+      <Try1>-599990</Try1>
       <Try2>0</Try2>
-      <Line />
-      <Name />
-      <Team />
+      <Line>Útok (1+2)</Line>
+      <Name>fff</Name>
+      <Team>zl</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
-        <int>0</int>
+        <int>3960</int>
+        <int>599990</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
+      <CreationDate>2026-12-03T20:21:25.8523733+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>jiné</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr />
