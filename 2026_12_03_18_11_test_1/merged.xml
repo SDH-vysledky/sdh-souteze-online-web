@@ -17,7 +17,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-11-21T10:37:57.5059753+01:00</CreationDate>
-      <Order>6</Order>
+      <Order>5</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-11-21T12:14:47.4376367+01:00</CreationDate>
-      <Order>4</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -103,7 +103,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-11-21T13:39:53.2258717+01:00</CreationDate>
-      <Order>5</Order>
+      <Order>4</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -124,7 +124,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-03T17:13:40.2515766+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -196,7 +196,7 @@
     <DataRecordClass>
       <StartNr>10</StartNr>
       <Category>dorky</Category>
-      <Try1>2640</Try1>
+      <Try1>-2640</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>test 5</Name>
@@ -211,7 +211,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-03T18:04:58.5690283+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -232,7 +232,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-03T18:13:11.7699534+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
