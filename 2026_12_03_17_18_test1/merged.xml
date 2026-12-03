@@ -365,7 +365,7 @@
     <DataRecordClass>
       <StartNr>3</StartNr>
       <Category>muzi</Category>
-      <Try1>-599990</Try1>
+      <Try1>599990</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>ccc</Name>
@@ -380,9 +380,8 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-03T17:27:22.9630891+01:00</CreationDate>
-      <Order>0</Order>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>jiné</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr />
