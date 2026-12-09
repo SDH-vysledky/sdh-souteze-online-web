@@ -1,0 +1,19 @@
+{
+  "popis": "Typy soutěží pro historii (beh / pu). Soubor udržuje web automaticky.",
+  "souteze": {
+    "2026_12_04_16_00_test_SCR": "pu",
+    "2026_12_03_18_11_test_1": "pu",
+    "2026_11_21_09_30_O_SAMETOVY_POHAR_POHORELICE_2026": "pu",
+    "2026_08_23_09_25_O_POHAR_SDH_LHOTA_ZLPS_2026": "pu",
+    "2026_06_28_07_19_Hasicsky_den_SAZOVICE_2026_ZLMH": "pu",
+    "2026_06_27_11_03_Hasicsky_den_SAZOVICE_ZLPS_2026": "pu",
+    "2026_05_30_08_04_ZLMH_Lhota_2026": "pu",
+    "2026_05_24_14_11_Lhota_60": "beh",
+    "2026_05_24_10_16_Lhotske_stovky_24_05_2026": "beh",
+    "2025_11_15_09_30_Sametovy_pohar_POHORELICE_2025": "pu",
+    "2025_06_21_11_49_Sazovice_2025": "pu",
+    "2025_06_01_13_45_LHOTSKE_SEDESATKY": "beh",
+    "2025_06_01_10_52_LHOTSKE_STOVKY": "beh",
+    "2025_05_24_08_46_O pohar SDH Lhota": "pu"
+  }
+}
