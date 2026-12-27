@@ -385,23 +385,24 @@
     <DataRecordClass>
       <StartNr>10</StartNr>
       <Category>dorci</Category>
-      <Try1>0</Try1>
+      <Try1>-4140</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Dci3</Name>
       <Team>Km</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
-        <int>0</int>
+        <int>4140</int>
+        <int>2500</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
+      <CreationDate>2026-12-27T19:48:45.9255598+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>nespojené savice</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>11</StartNr>
