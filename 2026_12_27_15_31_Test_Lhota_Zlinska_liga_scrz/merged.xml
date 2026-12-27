@@ -363,7 +363,7 @@
     <DataRecordClass>
       <StartNr>5</StartNr>
       <Category>ženy</Category>
-      <Try1>-3980</Try1>
+      <Try1>-599999</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Z2</Name>
@@ -380,6 +380,7 @@
       <CreationDate>2026-12-27T18:15:07.5059679+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>Nesportovní chování</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>6</StartNr>
