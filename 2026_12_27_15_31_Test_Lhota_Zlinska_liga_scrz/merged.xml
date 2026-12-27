@@ -299,7 +299,7 @@
     <DataRecordClass>
       <StartNr>2</StartNr>
       <Category>dorky</Category>
-      <Try1>-4620</Try1>
+      <Try1>4620</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Dky1</Name>
@@ -314,7 +314,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:58:39.4807194+01:00</CreationDate>
-      <Order>0</Order>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
