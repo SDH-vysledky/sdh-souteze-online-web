@@ -469,12 +469,12 @@
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>14</StartNr>
-      <Category>dorky</Category>
+      <Category>dorci</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Dky5</Name>
-      <Team>Km</Team>
+      <Name>Dci5</Name>
+      <Team>Uh</Team>
       <Valid>false</Valid>
       <Times>
         <int>0</int>
@@ -595,12 +595,12 @@
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>20</StartNr>
-      <Category>dorci</Category>
+      <Category>dorky</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Dci5</Name>
-      <Team>Uh</Team>
+      <Name>Dky5</Name>
+      <Team>Km</Team>
       <Valid>false</Valid>
       <Times>
         <int>0</int>
