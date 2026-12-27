@@ -17,7 +17,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:38:05.8370107+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -38,13 +38,13 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:39:18.7425184+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>3</StartNr>
       <Category>muži</Category>
-      <Try1>1940</Try1>
+      <Try1>-1940</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>M3</Name>
@@ -59,8 +59,9 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:45:17.8336402+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>nespojené savice</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>4</StartNr>
