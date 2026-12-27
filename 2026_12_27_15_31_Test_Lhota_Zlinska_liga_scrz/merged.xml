@@ -17,7 +17,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:38:05.8370107+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -81,7 +81,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:50:14.9276701+01:00</CreationDate>
-      <Order>4</Order>
+      <Order>5</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -146,28 +146,28 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:55:33.6430076+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>4</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>8</StartNr>
       <Category>muži</Category>
-      <Try1>0</Try1>
+      <Try1>4830</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>M8</Name>
       <Team>Zl</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
-        <int>0</int>
+        <int>1250</int>
+        <int>4830</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>2026-12-27T16:47:38.4301419+01:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-27T16:49:00.5008266+01:00</CreationDate>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
