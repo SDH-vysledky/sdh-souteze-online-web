@@ -320,22 +320,22 @@
     <DataRecordClass>
       <StartNr>3</StartNr>
       <Category>dorci</Category>
-      <Try1>6130</Try1>
+      <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Dci1</Name>
       <Team>Zl</Team>
       <Valid>false</Valid>
       <Times>
-        <int>5620</int>
-        <int>6130</int>
+        <int>0</int>
+        <int>0</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T17:46:25.9854664+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
