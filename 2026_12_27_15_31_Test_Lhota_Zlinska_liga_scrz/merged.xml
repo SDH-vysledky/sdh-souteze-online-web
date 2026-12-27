@@ -256,11 +256,11 @@
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>4</StartNr>
-      <Category />
+      <Category>dorky</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name />
+      <Name>Dky2</Name>
       <Team />
       <Valid>false</Valid>
       <Times>
