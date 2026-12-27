@@ -209,7 +209,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-27T15:57:26.7328736+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -364,22 +364,22 @@
     <DataRecordClass>
       <StartNr>9</StartNr>
       <Category>ženy</Category>
-      <Try1>0</Try1>
+      <Try1>4020</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Z3</Name>
       <Team>Km</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
-        <int>0</int>
+        <int>2690</int>
+        <int>4020</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-27T19:47:46.0505015+01:00</CreationDate>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
