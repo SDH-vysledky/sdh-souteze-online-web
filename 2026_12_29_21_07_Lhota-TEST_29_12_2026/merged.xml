@@ -66,22 +66,22 @@
     <DataRecordClass>
       <StartNr>4</StartNr>
       <Category>muži</Category>
-      <Try1>0</Try1>
+      <Try1>6420</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Veselá</Name>
       <Team>ZL</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
-        <int>0</int>
+        <int>6030</int>
+        <int>6420</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-29T21:25:47.6581151+01:00</CreationDate>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
