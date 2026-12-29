@@ -44,7 +44,7 @@
     <DataRecordClass>
       <StartNr>3</StartNr>
       <Category>muži</Category>
-      <Try1>7040</Try1>
+      <Try1>-7040</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Kněžpole B</Name>
@@ -59,8 +59,9 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-29T21:25:08.0746828+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>nenašroubovaný koš</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>5</StartNr>
