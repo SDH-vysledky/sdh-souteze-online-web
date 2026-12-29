@@ -23,7 +23,7 @@
     <DataRecordClass>
       <StartNr>2</StartNr>
       <Category>muži</Category>
-      <Try1>-2240</Try1>
+      <Try1>-599999</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Částkov</Name>
@@ -40,6 +40,7 @@
       <CreationDate>2026-12-29T21:09:43.4745696+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>Nesportovní chování</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>5</StartNr>
