@@ -129,7 +129,7 @@
     <DataRecordClass>
       <StartNr>9</StartNr>
       <Category>muži</Category>
-      <Try1>-599990</Try1>
+      <Try1>-599999</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Sazovice</Name>
@@ -146,7 +146,7 @@
       <CreationDate>2026-12-29T21:34:50.7457358+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>nenašroubovaný koš</Hodnoceni1>
+      <Hodnoceni1>Nesportovní chování</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>10</StartNr>
