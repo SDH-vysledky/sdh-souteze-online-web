@@ -17,13 +17,13 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-29T21:08:04.7372242+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>2</StartNr>
       <Category>muži</Category>
-      <Try1>2240</Try1>
+      <Try1>-2240</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Částkov</Name>
@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-29T21:09:43.4745696+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
