@@ -315,7 +315,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:48:25.1111841+01:00</CreationDate>
-      <Order>20</Order>
+      <Order>21</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -757,7 +757,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:06:28.4050365+01:00</CreationDate>
-      <Order>19</Order>
+      <Order>20</Order>
       <TextFormat>mss100</TextFormat>
       <Opakovani>ano</Opakovani>
       <OpakZa>10.4-1-4_č-1</OpakZa>
@@ -1173,28 +1173,28 @@
     <DataRecordClass>
       <StartNr>22-1-22_č-1</StartNr>
       <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
+      <Try1>5740</Try1>
       <Try2>0</Try2>
       <Line>Dráha 1</Line>
       <Name>PATÁKOVÁ Nikola</Name>
       <Team>Zádveřice</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
+        <int>5740</int>
         <int>0</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T18:31:54.0724899+01:00</CreationDate>
+      <Order>19</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>22-2-22_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
+      <Try1>7140</Try1>
       <Try2>0</Try2>
       <Line>Dráha 2</Line>
       <Name>NEVAŘIL Matyáš</Name>
@@ -1202,14 +1202,14 @@
       <Valid>false</Valid>
       <Times>
         <int>0</int>
-        <int>0</int>
+        <int>7140</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T18:31:54.6000294+01:00</CreationDate>
+      <Order>17</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
