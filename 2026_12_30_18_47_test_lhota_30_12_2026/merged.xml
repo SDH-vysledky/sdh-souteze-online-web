@@ -109,30 +109,6 @@
       <OpakPuvodni>2390|0|0|0|1950%2C2390%2C0%2C0|639342536118966145|||||</OpakPuvodni>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>7</StartNr>
-      <Category>muži</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Útok (1+2)</Line>
-      <Name>Mirošov C</Name>
-      <Team>ZL</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Opakovani>ceka</Opakovani>
-      <OpakZa>7</OpakZa>
-      <OpakPuvodni>0|0|0|0|0%2C0%2C0%2C0|0|||||</OpakPuvodni>
-    </DataRecordClass>
-    <DataRecordClass>
       <StartNr>8</StartNr>
       <Category>muži</Category>
       <Try1>-599999</Try1>
@@ -223,6 +199,30 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
+      <Name>Mirošov C</Name>
+      <Team>ZL</Team>
+      <Valid>false</Valid>
+      <Times>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </Times>
+      <Add1>0</Add1>
+      <Add2>0</Add2>
+      <CreationDate>0001-01-01T00:00:00</CreationDate>
+      <Order>0</Order>
+      <TextFormat>mss100</TextFormat>
+      <Opakovani>ano</Opakovani>
+      <OpakZa>7</OpakZa>
+      <OpakPuvodni>0|0|0|0|0%2C0%2C0%2C0|0|||||</OpakPuvodni>
+    </DataRecordClass>
+    <DataRecordClass>
+      <StartNr>13</StartNr>
+      <Category>muži</Category>
+      <Try1>0</Try1>
+      <Try2>0</Try2>
+      <Line>Útok (1+2)</Line>
       <Name>Pitín</Name>
       <Team>UH</Team>
       <Valid>false</Valid>
@@ -239,7 +239,7 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>13</StartNr>
+      <StartNr>14</StartNr>
       <Category>muži</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
@@ -260,7 +260,7 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>14</StartNr>
+      <StartNr>15</StartNr>
       <Category>muži</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
