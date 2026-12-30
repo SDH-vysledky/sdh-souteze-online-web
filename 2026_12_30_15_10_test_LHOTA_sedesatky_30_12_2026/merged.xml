@@ -17,7 +17,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:24.8317107+01:00</CreationDate>
-      <Order>10</Order>
+      <Order>11</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
-      <Order>15</Order>
+      <Order>16</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -250,7 +250,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:14:23.4009263+01:00</CreationDate>
-      <Order>11</Order>
+      <Order>12</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -315,7 +315,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:48:25.1111841+01:00</CreationDate>
-      <Order>19</Order>
+      <Order>20</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -378,7 +378,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:50:20.2606532+01:00</CreationDate>
-      <Order>9</Order>
+      <Order>10</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -504,7 +504,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:03:05.4903784+01:00</CreationDate>
-      <Order>15</Order>
+      <Order>16</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -568,7 +568,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:03:37.6441209+01:00</CreationDate>
-      <Order>8</Order>
+      <Order>9</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -589,7 +589,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:03:38.1176915+01:00</CreationDate>
-      <Order>11</Order>
+      <Order>12</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -631,7 +631,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:05:48.4532721+01:00</CreationDate>
-      <Order>16</Order>
+      <Order>17</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -652,7 +652,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:05:48.9256729+01:00</CreationDate>
-      <Order>13</Order>
+      <Order>14</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -757,7 +757,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:06:28.4050365+01:00</CreationDate>
-      <Order>18</Order>
+      <Order>19</Order>
       <TextFormat>mss100</TextFormat>
       <Opakovani>ano</Opakovani>
       <OpakZa>10.4-1-4_č-1</OpakZa>
@@ -844,7 +844,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:10:42.9157903+01:00</CreationDate>
-      <Order>14</Order>
+      <Order>15</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -886,7 +886,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:57:00.5258304+01:00</CreationDate>
-      <Order>7</Order>
+      <Order>8</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -907,7 +907,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:57:01.4480815+01:00</CreationDate>
-      <Order>12</Order>
+      <Order>13</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -928,7 +928,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:57:44.6603126+01:00</CreationDate>
-      <Order>6</Order>
+      <Order>7</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -1013,7 +1013,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:58:45.818383+01:00</CreationDate>
-      <Order>12</Order>
+      <Order>13</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -1034,7 +1034,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:58:46.3890077+01:00</CreationDate>
-      <Order>14</Order>
+      <Order>15</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -1055,7 +1055,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:59:43.2910742+01:00</CreationDate>
-      <Order>17</Order>
+      <Order>18</Order>
       <TextFormat>mss100</TextFormat>
       <Opakovani>ano</Opakovani>
       <OpakZa>16-1-16_č-1</OpakZa>
@@ -1104,7 +1104,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T18:30:56.0621511+01:00</CreationDate>
-      <Order>13</Order>
+      <Order>14</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -1131,28 +1131,28 @@
     <DataRecordClass>
       <StartNr>21-1-21_č-1</StartNr>
       <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
+      <Try1>1490</Try1>
       <Try2>0</Try2>
       <Line>Dráha 1</Line>
       <Name>ZRNÍKOVÁ Tereza</Name>
       <Team>Jasenná</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
+        <int>1490</int>
         <int>0</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T18:31:11.7587577+01:00</CreationDate>
+      <Order>6</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>21-2-21_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
+      <Try1>2750</Try1>
       <Try2>0</Try2>
       <Line>Dráha 2</Line>
       <Name>JURÁK Kryštof</Name>
@@ -1160,14 +1160,14 @@
       <Valid>false</Valid>
       <Times>
         <int>0</int>
-        <int>0</int>
+        <int>2750</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T18:31:12.2318903+01:00</CreationDate>
+      <Order>11</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
