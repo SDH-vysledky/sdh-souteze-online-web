@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
-      <Order>15</Order>
+      <Order>14</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -589,7 +589,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:03:38.1176915+01:00</CreationDate>
-      <Order>11</Order>
+      <Order>10</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -652,7 +652,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:05:48.9256729+01:00</CreationDate>
-      <Order>13</Order>
+      <Order>12</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -907,7 +907,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:57:01.4480815+01:00</CreationDate>
-      <Order>12</Order>
+      <Order>11</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -1034,7 +1034,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:58:46.3890077+01:00</CreationDate>
-      <Order>14</Order>
+      <Order>13</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -1064,7 +1064,7 @@
     <DataRecordClass>
       <StartNr>19.16-2-16_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
-      <Try1>2530</Try1>
+      <Try1>-2530</Try1>
       <Try2>0</Try2>
       <Line>Dráha 2</Line>
       <Name>KOŠÁREK Jakub</Name>
@@ -1079,7 +1079,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:59:44.5002354+01:00</CreationDate>
-      <Order>10</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
       <Opakovani>ano</Opakovani>
       <OpakZa>16-2-16_b-1</OpakZa>
