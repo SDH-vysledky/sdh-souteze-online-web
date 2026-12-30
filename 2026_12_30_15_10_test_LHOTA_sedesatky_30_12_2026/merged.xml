@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
-      <Order>4</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -277,7 +277,7 @@
     <DataRecordClass>
       <StartNr>5-2-5_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
-      <Try1>3050</Try1>
+      <Try1>-3050</Try1>
       <Try2>0</Try2>
       <Line>Dráha 2</Line>
       <Name>VRZALA Dušan</Name>
@@ -292,7 +292,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:14:24.5230033+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
