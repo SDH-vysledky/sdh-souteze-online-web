@@ -65,23 +65,24 @@
     <DataRecordClass>
       <StartNr>5</StartNr>
       <Category>muži</Category>
-      <Try1>0</Try1>
+      <Try1>-599990</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Bratřejov</Name>
       <Team>ZL</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
-        <int>0</int>
+        <int>2980</int>
+        <int>599990</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
+      <CreationDate>2026-12-30T18:57:35.3254157+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>nedokončeno / nesestříknuto</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>6</StartNr>
