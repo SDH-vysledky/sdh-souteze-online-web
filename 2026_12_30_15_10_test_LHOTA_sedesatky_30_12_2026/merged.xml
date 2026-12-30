@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -86,7 +86,7 @@
     <DataRecordClass>
       <StartNr>2-2-2_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1740</Try1>
+      <Try1>-1740</Try1>
       <Try2>0</Try2>
       <Line>Dráha 2</Line>
       <Name>FAJGAR Lukáš</Name>
@@ -101,7 +101,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:12:38.7647576+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
