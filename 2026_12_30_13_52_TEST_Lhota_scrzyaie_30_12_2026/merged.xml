@@ -66,7 +66,7 @@
     <DataRecordClass>
       <StartNr>4</StartNr>
       <Category>muži</Category>
-      <Try1>-3470</Try1>
+      <Try1>-599999</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Kněžpole B</Name>
@@ -83,6 +83,7 @@
       <CreationDate>2026-12-30T13:56:06.4704482+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>Nesportovní chování</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>5</StartNr>
