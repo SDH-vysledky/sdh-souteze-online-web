@@ -23,7 +23,7 @@
     <DataRecordClass>
       <StartNr>2</StartNr>
       <Category>muži</Category>
-      <Try1>24920</Try1>
+      <Try1>-24920</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Březolupy</Name>
@@ -38,8 +38,9 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T13:54:20.1543657+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>nespojené savice</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>3</StartNr>
