@@ -17,7 +17,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T13:53:06.5814071+01:00</CreationDate>
-      <Order>11</Order>
+      <Order>10</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -60,7 +60,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T13:55:10.2796957+01:00</CreationDate>
-      <Order>8</Order>
+      <Order>7</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -103,7 +103,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T13:56:32.6571107+01:00</CreationDate>
-      <Order>4</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -124,7 +124,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T13:57:25.4405281+01:00</CreationDate>
-      <Order>10</Order>
+      <Order>9</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -145,7 +145,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T13:58:14.3360571+01:00</CreationDate>
-      <Order>5</Order>
+      <Order>4</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -166,7 +166,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T14:02:04.7537463+01:00</CreationDate>
-      <Order>7</Order>
+      <Order>6</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -209,7 +209,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T14:03:35.1058583+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -230,7 +230,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T14:04:26.0404709+01:00</CreationDate>
-      <Order>9</Order>
+      <Order>8</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -251,7 +251,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T14:05:58.6195654+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -272,13 +272,13 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T14:06:17.167482+01:00</CreationDate>
-      <Order>6</Order>
+      <Order>5</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>16</StartNr>
       <Category>muži</Category>
-      <Try1>1750</Try1>
+      <Try1>-1750</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Pitín</Name>
@@ -293,7 +293,8 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T14:06:52.739949+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>pomoc při stříkání a druhého terče</Hodnoceni1>
     </DataRecordClass>
   </Vysledky>
