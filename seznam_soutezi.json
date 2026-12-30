@@ -1,6 +1,8 @@
 {
   "popis": "Typy soutěží pro historii (beh / pu). Soubor udržuje web automaticky.",
   "souteze": {
+    "2026_12_30_15_10_test_LHOTA_sedesatky_30_12_2026": "beh",
+    "2026_12_30_13_52_TEST_Lhota_scrzyaie_30_12_2026": "pu",
     "2026_12_29_21_07_Lhota-TEST_29_12_2026": "pu",
     "2026_12_27_15_31_Test_Lhota_Zlinska_liga_scrz": "pu",
     "2026_12_04_16_00_test_SCR": "pu",
