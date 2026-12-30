@@ -191,29 +191,6 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>4-1-4_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŠTACHOVÁ Aneta</Name>
-      <Team>Pozděchov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Opakovani>ceka</Opakovani>
-      <OpakPuvodni>0|0|0|0|0%2C0%2C0%2C0|639342404425560398|||||</OpakPuvodni>
-    </DataRecordClass>
-    <DataRecordClass>
       <StartNr>4-2-4_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
       <Try1>1850</Try1>
@@ -634,6 +611,30 @@
       <CreationDate>0001-01-01T00:00:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+    </DataRecordClass>
+    <DataRecordClass>
+      <StartNr>10.4-1-4_č-1</StartNr>
+      <Category>Mladší dívky do 11 let</Category>
+      <Try1>0</Try1>
+      <Try2>0</Try2>
+      <Line>Dráha 1</Line>
+      <Name>ŠTACHOVÁ Aneta</Name>
+      <Team>Pozděchov</Team>
+      <Valid>false</Valid>
+      <Times>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </Times>
+      <Add1>0</Add1>
+      <Add2>0</Add2>
+      <CreationDate>0001-01-01T00:00:00</CreationDate>
+      <Order>0</Order>
+      <TextFormat>mss100</TextFormat>
+      <Opakovani>ano</Opakovani>
+      <OpakZa>4-1-4_č-1</OpakZa>
+      <OpakPuvodni>0|0|0|0|0%2C0%2C0%2C0|639342404425560398|||||</OpakPuvodni>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>11-1-11_č-1</StartNr>
