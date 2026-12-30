@@ -26,7 +26,7 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Částkov</Name>
+      <Name>Březolupy</Name>
       <Team>UH</Team>
       <Valid>false</Valid>
       <Times>
@@ -47,7 +47,7 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Kněžpole B</Name>
+      <Name>Částkov</Name>
       <Team>UH</Team>
       <Valid>false</Valid>
       <Times>
@@ -68,8 +68,8 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Veselá</Name>
-      <Team>ZL</Team>
+      <Name>Kněžpole B</Name>
+      <Team>UH</Team>
       <Valid>false</Valid>
       <Times>
         <int>0</int>
@@ -89,7 +89,7 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Bratřejov</Name>
+      <Name>Veselá</Name>
       <Team>ZL</Team>
       <Valid>false</Valid>
       <Times>
@@ -110,6 +110,27 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
+      <Name>Bratřejov</Name>
+      <Team>ZL</Team>
+      <Valid>false</Valid>
+      <Times>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </Times>
+      <Add1>0</Add1>
+      <Add2>0</Add2>
+      <CreationDate>0001-01-01T00:00:00</CreationDate>
+      <Order>0</Order>
+      <TextFormat>mss100</TextFormat>
+    </DataRecordClass>
+    <DataRecordClass>
+      <StartNr>7</StartNr>
+      <Category>muži</Category>
+      <Try1>0</Try1>
+      <Try2>0</Try2>
+      <Line>Útok (1+2)</Line>
       <Name>Mirošov C</Name>
       <Team>ZL</Team>
       <Valid>false</Valid>
@@ -126,7 +147,7 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>8</StartNr>
+      <StartNr>9</StartNr>
       <Category>muži</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
@@ -147,7 +168,7 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>10</StartNr>
+      <StartNr>11</StartNr>
       <Category>muži</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
@@ -168,7 +189,7 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>12</StartNr>
+      <StartNr>13</StartNr>
       <Category>muži</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
@@ -189,7 +210,7 @@
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
-      <StartNr>15</StartNr>
+      <StartNr>16</StartNr>
       <Category>muži</Category>
       <Try1>0</Try1>
       <Try2>0</Try2>
