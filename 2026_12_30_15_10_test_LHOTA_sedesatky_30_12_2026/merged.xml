@@ -1,2560 +1,2560 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vysledky><DataRecordClass>
-      <StartNr>1-1-1_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>2510</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ADAMUŠKOVÁ Gabriela</Name>
-      <Team>Pozděchov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>2510</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:11:24.8317107+01:00</CreationDate>
-      <Order>13</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>1-2-1_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>4550</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>JANÍK Tomáš</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>4550</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
-      <Order>16</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>1-3-25_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>1620</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>BEČICA Sebastian</Name>
-      <Team>Vizovice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>1620</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:11:25.6543309+01:00</CreationDate>
-      <Order>2</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>2-1-2_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1340</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>HREHUŠOVÁ Barbora</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1340</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:12:38.1731776+01:00</CreationDate>
-      <Order>6</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>2-2-2_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>-1740</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>FAJGAR Lukáš</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1740</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:12:38.7647576+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>nedokončeno</Hodnoceni1>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>2-3-26_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>2070</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>HANÁČKOVÁ Kristýna</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>2070</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:12:39.7255909+01:00</CreationDate>
-      <Order>6</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>3-1-3_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>-599999</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>TRČKOVÁ Stela</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>3870</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:13:12.8175151+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>Nesportovní chování</Hodnoceni1>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>3-2-3_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1880</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>TRECHA Jonáš</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1880</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:13:13.9468681+01:00</CreationDate>
-      <Order>8</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>3-3-27_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>3370</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>LIČMANOVÁ Adéla</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>3370</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:13:14.734861+01:00</CreationDate>
-      <Order>12</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>4-2-4_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1850</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>LEBÁNEK Matyas</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1850</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:14:03.064343+01:00</CreationDate>
-      <Order>7</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>4-3-28_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>2790</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>ŠOLC Michal</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>2790</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:14:03.6051091+01:00</CreationDate>
-      <Order>10</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>5-1-5_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>2660</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>MARTINCOVÁ Adéla</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>2660</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:14:23.4009263+01:00</CreationDate>
-      <Order>14</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>5-2-5_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>-3050</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>VRZALA Dušan</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>3050</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:14:24.5230033+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>nespojené koncovky</Hodnoceni1>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>5-3-29_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>-3420</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>KOKEŠ Václav Aron</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>3420</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:14:25.0085414+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>seskočení před ohraňující čáru</Hodnoceni1>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>6-1-6_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>9670</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>TRECHOVÁ Amálie</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>9670</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:48:25.1111841+01:00</CreationDate>
-      <Order>23</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>6-2-6_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1760</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>BROSTÍK František</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1760</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:14:49.3144896+01:00</CreationDate>
-      <Order>5</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>6-3-30_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>1380</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>SOUKUP Jaromír</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>1380</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:14:49.8601447+01:00</CreationDate>
-      <Order>1</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>7-1-7_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>2500</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>BORÁŇOVÁ Kristýna</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>2500</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:50:20.2606532+01:00</CreationDate>
-      <Order>12</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>7-2-7_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1630</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>TOMÁNEK Matěj</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1630</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:50:21.07047+01:00</CreationDate>
-      <Order>4</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>7-3-31_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>1970</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>KALIVODOVÁ Anna Lotty</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>1970</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T15:50:22.5865763+01:00</CreationDate>
-      <Order>4</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>8-1-8_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>820</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŽÍLOVÁ Adriana</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>820</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:02:51.1832598+01:00</CreationDate>
-      <Order>1</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>8-2-8_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1370</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>DOMINEC Ondřej</Name>
-      <Team>Šarovy</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1370</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:02:52.2677314+01:00</CreationDate>
-      <Order>1</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>8-3-32_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>1770</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>VÍTEK Kryštof</Name>
-      <Team>Provodov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>1770</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:02:52.9499083+01:00</CreationDate>
-      <Order>3</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>9-1-9_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>3200</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>OBRTELOVÁ Marie</Name>
-      <Team>Chrastěšov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>3200</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:03:05.4903784+01:00</CreationDate>
-      <Order>18</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>9-2-9_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>-2050</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>ŠEVČÍK Patrik</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>2050</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:03:06.1415145+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>chybný start</Hodnoceni1>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>9-3-33_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>2590</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>SOUKUP Filip</Name>
-      <Team>Šarovy</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>2590</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:03:06.7921933+01:00</CreationDate>
-      <Order>9</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>10-1-10_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>2250</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>LUKÁŠOVÁ Lucie</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>2250</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:03:37.6441209+01:00</CreationDate>
-      <Order>11</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>10-2-10_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>2780</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>HRUŠKA Antonín</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>2780</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:03:38.1176915+01:00</CreationDate>
-      <Order>12</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>10-3-34_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>3200</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>BAJZOVÁ Anna</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>3200</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:03:38.7539945+01:00</CreationDate>
-      <Order>11</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>11-1-11_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>3730</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>STODŮLKOVÁ Magda</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>3730</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:05:48.4532721+01:00</CreationDate>
-      <Order>19</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>11-2-11_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>3140</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>SOUKUP Šimon</Name>
-      <Team>Šarovy</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>3140</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:05:48.9256729+01:00</CreationDate>
-      <Order>14</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>11-3-35_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>2090</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>HREHUŠ Ondřej</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>2090</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:05:49.5175908+01:00</CreationDate>
-      <Order>7</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>12-1-12_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1330</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŠŮSTKOVÁ Barbora</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1330</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:06:00.8367507+01:00</CreationDate>
-      <Order>5</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>12-2-12_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1820</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>POPELKA Vít</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1820</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:06:01.3297885+01:00</CreationDate>
-      <Order>6</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>12-3-36_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>2470</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>SLAVÍK Tadeáš</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>2470</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:06:02.0710328+01:00</CreationDate>
-      <Order>8</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>12.4-1-4_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>6300</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŠTACHOVÁ Aneta</Name>
-      <Team>Pozděchov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>6300</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:06:28.4050365+01:00</CreationDate>
-      <Order>22</Order>
-      <TextFormat>mss100</TextFormat>
-      <Opakovani>ano</Opakovani>
-      <OpakZa>10.4-1-4_č-1</OpakZa>
-      <OpakPuvodni>15390|0|0|0|15390%2C0%2C0%2C0|639342470439912136|||ano|4-1-4_%C4%8D-1|0%7C0%7C0%7C0%7C0%252C0%252C0%252C0%7C639342404425560398%7C%7C%7C%7C%7C</OpakPuvodni>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>13-1-13_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1010</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>CHYTILOVÁ Adriana</Name>
-      <Team>Hřivínův Újezd</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1010</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:10:28.8456318+01:00</CreationDate>
-      <Order>2</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>13-2-13_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1590</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>MALÝ Matyáš</Name>
-      <Team>Chrastěšov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1590</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:10:29.5061582+01:00</CreationDate>
-      <Order>3</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>13-3-37_b-1</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>2000</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>JANÍKOVÁ Julie</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>2000</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:10:29.9923589+01:00</CreationDate>
-      <Order>5</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>14-1-14_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>3070</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>KALIVODOVÁ Betty</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>3070</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:10:42.9157903+01:00</CreationDate>
-      <Order>17</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>14-2-14_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>1390</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>MÁČALA Roman</Name>
-      <Team>Lutonina</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>1390</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:10:43.6269788+01:00</CreationDate>
-      <Order>2</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>15-1-15_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>2060</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ZRNÍKOVÁ Denisa</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>2060</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:57:00.5258304+01:00</CreationDate>
-      <Order>10</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>15-2-15_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>2850</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>VITA Maxmilián</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>2850</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:57:01.4480815+01:00</CreationDate>
-      <Order>13</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>17-1-17_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1530</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>VRUBLOVÁ Zuzana</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1530</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:57:44.6603126+01:00</CreationDate>
-      <Order>9</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>17-2-17_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>2110</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>SOUKUP Marek</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>2110</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:57:45.2698889+01:00</CreationDate>
-      <Order>9</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>18-1-18_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1140</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>KLIMKOVÁ Viktorie</Name>
-      <Team>Kvítkovice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1140</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:58:22.3455016+01:00</CreationDate>
-      <Order>3</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>18-2-18_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>-3650</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>KOBYLÍK Robin</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>3650</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:58:22.7471191+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>nepřekonání překážky s nářadím nebo vybaením</Hodnoceni1>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>19-1-19_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>2680</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>NEVAŘILOVÁ Klára</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>2680</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:58:45.818383+01:00</CreationDate>
-      <Order>15</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>19-2-19_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>3240</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>ČALA Robert</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>3240</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:58:46.3890077+01:00</CreationDate>
-      <Order>15</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>19.16-1-16_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>3770</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>AMBRUZOVÁ Johana</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>3770</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:59:43.2910742+01:00</CreationDate>
-      <Order>20</Order>
-      <TextFormat>mss100</TextFormat>
-      <Opakovani>ano</Opakovani>
-      <OpakZa>16-1-16_č-1</OpakZa>
-      <OpakPuvodni>1240|0|0|0|1240%2C0%2C0%2C0|639342502428290169|||||</OpakPuvodni>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>19.16-2-16_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>-2530</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>KOŠÁREK Jakub</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>2530</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T17:59:44.5002354+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>nedokončeno</Hodnoceni1>
-      <Opakovani>ano</Opakovani>
-      <OpakZa>16-2-16_b-1</OpakZa>
-      <OpakPuvodni>2180|0|0|0|0%2C2180%2C0%2C0|639342502444049973|||||</OpakPuvodni>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>20-1-20_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>2930</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>BÁRTÍKOVÁ Nikola</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>2930</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:30:56.0621511+01:00</CreationDate>
-      <Order>16</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>20-2-20_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>2330</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>HRUBÝ Šimon</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>2330</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:30:56.4514283+01:00</CreationDate>
-      <Order>10</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>21-1-21_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1490</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ZRNÍKOVÁ Tereza</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1490</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:31:11.7587577+01:00</CreationDate>
-      <Order>8</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>21-2-21_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>2750</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>JURÁK Kryštof</Name>
-      <Team>Hřivínův Újezd</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>2750</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:31:12.2318903+01:00</CreationDate>
-      <Order>11</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>22-1-22_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>5740</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>PATÁKOVÁ Nikola</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>5740</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:31:54.0724899+01:00</CreationDate>
-      <Order>21</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>22-2-22_b-1</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>7140</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>NEVAŘIL Matyáš</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>7140</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:31:54.6000294+01:00</CreationDate>
-      <Order>17</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>23-1-23_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1310</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>HANUSOVÁ Jozefa</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1310</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:32:20.9534752+01:00</CreationDate>
-      <Order>4</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>24-1-24_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>1480</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>DOLNÍKOVÁ Veronika</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>1480</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:32:30.1343861+01:00</CreationDate>
-      <Order>7</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>25-1-25_č-1</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>-599990</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŠOPÍKOVÁ Marie</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>599990</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>2026-12-30T18:32:54.007026+01:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-      <Hodnoceni1>nedokončeno</Hodnoceni1>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>26-1-1_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ADAMUŠKOVÁ Gabriela</Name>
-      <Team>Pozděchov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>26-2-1_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>JANÍK Tomáš</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>26-3-25_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>BEČICA Sebastian</Name>
-      <Team>Vizovice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>27-1-2_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>HREHUŠOVÁ Barbora</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>27-2-2_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>FAJGAR Lukáš</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>27-3-26_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>HANÁČKOVÁ Kristýna</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>28-1-3_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>TRČKOVÁ Stela</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>28-2-3_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>TRECHA Jonáš</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>28-3-27_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>LIČMANOVÁ Adéla</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>29-1-4_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŠTACHOVÁ Aneta</Name>
-      <Team>Pozděchov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>29-2-4_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>LEBÁNEK Matyas</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>29-3-28_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>ŠOLC Michal</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>30-1-5_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>MARTINCOVÁ Adéla</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>30-2-5_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>VRZALA Dušan</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>30-3-29_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>KOKEŠ Václav Aron</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>31-1-6_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>TRECHOVÁ Amálie</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>31-2-6_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>BROSTÍK František</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>31-3-30_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>SOUKUP Jaromír</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>32-1-7_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>BORÁŇOVÁ Kristýna</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>32-2-7_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>TOMÁNEK Matěj</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>32-3-31_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>KALIVODOVÁ Anna Lotty</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>33-1-8_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŽÍLOVÁ Adriana</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>33-2-8_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>DOMINEC Ondřej</Name>
-      <Team>Šarovy</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>33-3-32_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>VÍTEK Kryštof</Name>
-      <Team>Provodov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>34-1-9_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>OBRTELOVÁ Marie</Name>
-      <Team>Chrastěšov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>34-2-9_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>ŠEVČÍK Patrik</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>34-3-33_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>SOUKUP Filip</Name>
-      <Team>Šarovy</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>35-1-10_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>LUKÁŠOVÁ Lucie</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>35-2-10_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>HRUŠKA Antonín</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>35-3-34_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>BAJZOVÁ Anna</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>36-1-11_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>STODŮLKOVÁ Magda</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>36-2-11_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>SOUKUP Šimon</Name>
-      <Team>Šarovy</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>36-3-35_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>HREHUŠ Ondřej</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>37-1-12_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŠŮSTKOVÁ Barbora</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>37-2-12_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>POPELKA Vít</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>37-3-36_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>SLAVÍK Tadeáš</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>38-1-13_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>CHYTILOVÁ Adriana</Name>
-      <Team>Hřivínův Újezd</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>38-2-13_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>MALÝ Matyáš</Name>
-      <Team>Chrastěšov</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>38-3-37_b-2</StartNr>
-      <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 3</Line>
-      <Name>JANÍKOVÁ Julie</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>39-1-14_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>KALIVODOVÁ Betty</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>39-2-14_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>MÁČALA Roman</Name>
-      <Team>Lutonina</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>40-1-15_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ZRNÍKOVÁ Denisa</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>40-2-15_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>VITA Maxmilián</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>41-1-16_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>AMBRUZOVÁ Johana</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>41-2-16_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>KOŠÁREK Jakub</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>42-1-17_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>VRUBLOVÁ Zuzana</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>42-2-17_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>SOUKUP Marek</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>43-1-18_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>KLIMKOVÁ Viktorie</Name>
-      <Team>Kvítkovice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>43-2-18_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>KOBYLÍK Robin</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>44-1-19_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>NEVAŘILOVÁ Klára</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>44-2-19_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>ČALA Robert</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>45-1-20_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>BÁRTÍKOVÁ Nikola</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>45-2-20_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>HRUBÝ Šimon</Name>
-      <Team>Pohořelice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>46-1-21_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ZRNÍKOVÁ Tereza</Name>
-      <Team>Jasenná</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>46-2-21_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>JURÁK Kryštof</Name>
-      <Team>Hřivínův Újezd</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>47-1-22_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>PATÁKOVÁ Nikola</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>47-2-22_b-2</StartNr>
-      <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 2</Line>
-      <Name>NEVAŘIL Matyáš</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>48-1-23_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>HANUSOVÁ Jozefa</Name>
-      <Team>Horní Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>49-1-24_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>DOLNÍKOVÁ Veronika</Name>
-      <Team>Zádveřice</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>50-1-25_č-2</StartNr>
-      <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line>Dráha 1</Line>
-      <Name>ŠOPÍKOVÁ Marie</Name>
-      <Team>Lhota</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-    <DataRecordClass>
-      <StartNr>50-konec</StartNr>
-      <Category>+++++</Category>
-      <Try1>0</Try1>
-      <Try2>0</Try2>
-      <Line />
-      <Name>+++++</Name>
-      <Team>+++++</Team>
-      <Valid>false</Valid>
-      <Times>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-        <int>0</int>
-      </Times>
-      <Add1>0</Add1>
-      <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
-      <TextFormat>mss100</TextFormat>
-    </DataRecordClass>
-  </Vysledky>
+			<StartNr>1-1-1_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>2510</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ADAMUŠKOVÁ Gabriela</Name>
+			<Team>Pozděchov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>2510</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:11:24.8317107+01:00</CreationDate>
+			<Order>13</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>1-2-1_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>4550</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>JANÍK Tomáš</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>4550</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
+			<Order>16</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>1-3-25_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>1620</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>BEČICA Sebastian</Name>
+			<Team>Vizovice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>1620</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:11:25.6543309+01:00</CreationDate>
+			<Order>2</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>2-1-2_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1340</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>HREHUŠOVÁ Barbora</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1340</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:12:38.1731776+01:00</CreationDate>
+			<Order>6</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>2-2-2_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>-1740</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>FAJGAR Lukáš</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1740</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:12:38.7647576+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>nedokončeno</Hodnoceni1>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>2-3-26_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>2070</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>HANÁČKOVÁ Kristýna</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>2070</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:12:39.7255909+01:00</CreationDate>
+			<Order>6</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>3-1-3_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>-599999</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>TRČKOVÁ Stela</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>3870</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:13:12.8175151+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>Nesportovní chování</Hodnoceni1>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>3-2-3_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1880</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>TRECHA Jonáš</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1880</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:13:13.9468681+01:00</CreationDate>
+			<Order>8</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>3-3-27_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>3370</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>LIČMANOVÁ Adéla</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>3370</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:13:14.734861+01:00</CreationDate>
+			<Order>12</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>4-2-4_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1850</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>LEBÁNEK Matyas</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1850</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:14:03.064343+01:00</CreationDate>
+			<Order>7</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>4-3-28_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>2790</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>ŠOLC Michal</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>2790</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:14:03.6051091+01:00</CreationDate>
+			<Order>10</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>5-1-5_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>2660</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>MARTINCOVÁ Adéla</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>2660</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:14:23.4009263+01:00</CreationDate>
+			<Order>14</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>5-2-5_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>-3050</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>VRZALA Dušan</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>3050</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:14:24.5230033+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>nespojené koncovky</Hodnoceni1>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>5-3-29_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>-3420</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>KOKEŠ Václav Aron</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>3420</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:14:25.0085414+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>seskočení před ohraňující čáru</Hodnoceni1>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>6-1-6_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>9670</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>TRECHOVÁ Amálie</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>9670</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:48:25.1111841+01:00</CreationDate>
+			<Order>23</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>6-2-6_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1760</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>BROSTÍK František</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1760</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:14:49.3144896+01:00</CreationDate>
+			<Order>5</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>6-3-30_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>1380</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>SOUKUP Jaromír</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>1380</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:14:49.8601447+01:00</CreationDate>
+			<Order>1</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>7-1-7_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>2500</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>BORÁŇOVÁ Kristýna</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>2500</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:50:20.2606532+01:00</CreationDate>
+			<Order>12</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>7-2-7_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1630</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>TOMÁNEK Matěj</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1630</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:50:21.07047+01:00</CreationDate>
+			<Order>4</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>7-3-31_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>1970</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>KALIVODOVÁ Anna Lotty</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>1970</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T15:50:22.5865763+01:00</CreationDate>
+			<Order>4</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>8-1-8_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>820</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŽÍLOVÁ Adriana</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>820</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:02:51.1832598+01:00</CreationDate>
+			<Order>1</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>8-2-8_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1370</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>DOMINEC Ondřej</Name>
+			<Team>Šarovy</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1370</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:02:52.2677314+01:00</CreationDate>
+			<Order>1</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>8-3-32_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>1770</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>VÍTEK Kryštof</Name>
+			<Team>Provodov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>1770</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:02:52.9499083+01:00</CreationDate>
+			<Order>3</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>9-1-9_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>3200</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>OBRTELOVÁ Marie</Name>
+			<Team>Chrastěšov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>3200</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:03:05.4903784+01:00</CreationDate>
+			<Order>18</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>9-2-9_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>-2050</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>ŠEVČÍK Patrik</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>2050</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:03:06.1415145+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>chybný start</Hodnoceni1>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>9-3-33_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>2590</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>SOUKUP Filip</Name>
+			<Team>Šarovy</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>2590</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:03:06.7921933+01:00</CreationDate>
+			<Order>9</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>10-1-10_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>2250</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>LUKÁŠOVÁ Lucie</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>2250</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:03:37.6441209+01:00</CreationDate>
+			<Order>11</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>10-2-10_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>2780</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>HRUŠKA Antonín</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>2780</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:03:38.1176915+01:00</CreationDate>
+			<Order>12</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>10-3-34_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>3200</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>BAJZOVÁ Anna</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>3200</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:03:38.7539945+01:00</CreationDate>
+			<Order>11</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>11-1-11_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>3730</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>STODŮLKOVÁ Magda</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>3730</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:05:48.4532721+01:00</CreationDate>
+			<Order>19</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>11-2-11_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>3140</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>SOUKUP Šimon</Name>
+			<Team>Šarovy</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>3140</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:05:48.9256729+01:00</CreationDate>
+			<Order>14</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>11-3-35_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>2090</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>HREHUŠ Ondřej</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>2090</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:05:49.5175908+01:00</CreationDate>
+			<Order>7</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>12-1-12_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1330</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŠŮSTKOVÁ Barbora</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1330</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:06:00.8367507+01:00</CreationDate>
+			<Order>5</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>12-2-12_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1820</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>POPELKA Vít</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1820</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:06:01.3297885+01:00</CreationDate>
+			<Order>6</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>12-3-36_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>2470</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>SLAVÍK Tadeáš</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>2470</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:06:02.0710328+01:00</CreationDate>
+			<Order>8</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>12.4-1-4_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>6300</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŠTACHOVÁ Aneta</Name>
+			<Team>Pozděchov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>6300</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:06:28.4050365+01:00</CreationDate>
+			<Order>22</Order>
+			<TextFormat>mss100</TextFormat>
+			<Opakovani>ano</Opakovani>
+			<OpakZa>10.4-1-4_č-1</OpakZa>
+			<OpakPuvodni>15390|0|0|0|15390%2C0%2C0%2C0|639342470439912136|||ano|4-1-4_%C4%8D-1|0%7C0%7C0%7C0%7C0%252C0%252C0%252C0%7C639342404425560398%7C%7C%7C%7C%7C</OpakPuvodni>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>13-1-13_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1010</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>CHYTILOVÁ Adriana</Name>
+			<Team>Hřivínův Újezd</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1010</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:10:28.8456318+01:00</CreationDate>
+			<Order>2</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>13-2-13_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1590</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>MALÝ Matyáš</Name>
+			<Team>Chrastěšov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1590</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:10:29.5061582+01:00</CreationDate>
+			<Order>3</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>13-3-37_b-1</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>2000</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>JANÍKOVÁ Julie</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>2000</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:10:29.9923589+01:00</CreationDate>
+			<Order>5</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>14-1-14_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>3070</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>KALIVODOVÁ Betty</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>3070</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:10:42.9157903+01:00</CreationDate>
+			<Order>17</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>14-2-14_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>1390</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>MÁČALA Roman</Name>
+			<Team>Lutonina</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>1390</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:10:43.6269788+01:00</CreationDate>
+			<Order>2</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>15-1-15_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>2060</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ZRNÍKOVÁ Denisa</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>2060</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:57:00.5258304+01:00</CreationDate>
+			<Order>10</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>15-2-15_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>2850</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>VITA Maxmilián</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>2850</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:57:01.4480815+01:00</CreationDate>
+			<Order>13</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>17-1-17_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1530</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>VRUBLOVÁ Zuzana</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1530</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:57:44.6603126+01:00</CreationDate>
+			<Order>9</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>17-2-17_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>2110</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>SOUKUP Marek</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>2110</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:57:45.2698889+01:00</CreationDate>
+			<Order>9</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>18-1-18_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1140</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>KLIMKOVÁ Viktorie</Name>
+			<Team>Kvítkovice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1140</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:58:22.3455016+01:00</CreationDate>
+			<Order>3</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>18-2-18_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>-3650</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>KOBYLÍK Robin</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>3650</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:58:22.7471191+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>nepřekonání překážky s nářadím nebo vybaením</Hodnoceni1>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>19-1-19_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>2680</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>NEVAŘILOVÁ Klára</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>2680</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:58:45.818383+01:00</CreationDate>
+			<Order>15</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>19-2-19_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>3240</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>ČALA Robert</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>3240</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:58:46.3890077+01:00</CreationDate>
+			<Order>15</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>19.16-1-16_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>3770</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>AMBRUZOVÁ Johana</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>3770</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:59:43.2910742+01:00</CreationDate>
+			<Order>20</Order>
+			<TextFormat>mss100</TextFormat>
+			<Opakovani>ano</Opakovani>
+			<OpakZa>16-1-16_č-1</OpakZa>
+			<OpakPuvodni>1240|0|0|0|1240%2C0%2C0%2C0|639342502428290169|||||</OpakPuvodni>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>19.16-2-16_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>-2530</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>KOŠÁREK Jakub</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>2530</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T17:59:44.5002354+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>nedokončeno</Hodnoceni1>
+			<Opakovani>ano</Opakovani>
+			<OpakZa>16-2-16_b-1</OpakZa>
+			<OpakPuvodni>2180|0|0|0|0%2C2180%2C0%2C0|639342502444049973|||||</OpakPuvodni>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>20-1-20_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>2930</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>BÁRTÍKOVÁ Nikola</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>2930</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:30:56.0621511+01:00</CreationDate>
+			<Order>16</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>20-2-20_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>2330</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>HRUBÝ Šimon</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>2330</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:30:56.4514283+01:00</CreationDate>
+			<Order>10</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>21-1-21_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1490</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ZRNÍKOVÁ Tereza</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1490</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:31:11.7587577+01:00</CreationDate>
+			<Order>8</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>21-2-21_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>2750</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>JURÁK Kryštof</Name>
+			<Team>Hřivínův Újezd</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>2750</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:31:12.2318903+01:00</CreationDate>
+			<Order>11</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>22-1-22_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>5740</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>PATÁKOVÁ Nikola</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>5740</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:31:54.0724899+01:00</CreationDate>
+			<Order>21</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>22-2-22_b-1</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>7140</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>NEVAŘIL Matyáš</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>7140</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:31:54.6000294+01:00</CreationDate>
+			<Order>17</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>23-1-23_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1310</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>HANUSOVÁ Jozefa</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1310</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:32:20.9534752+01:00</CreationDate>
+			<Order>4</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>24-1-24_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>1480</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>DOLNÍKOVÁ Veronika</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>1480</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:32:30.1343861+01:00</CreationDate>
+			<Order>7</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>25-1-25_č-1</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>-599990</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŠOPÍKOVÁ Marie</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>599990</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>2026-12-30T18:32:54.007026+01:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+			<Hodnoceni1>nedokončeno</Hodnoceni1>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>26-1-1_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ADAMUŠKOVÁ Gabriela</Name>
+			<Team>Pozděchov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>26-2-1_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>JANÍK Tomáš</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>26-3-25_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>BEČICA Sebastian</Name>
+			<Team>Vizovice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>27-1-2_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>HREHUŠOVÁ Barbora</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>27-2-2_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>FAJGAR Lukáš</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>27-3-26_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>HANÁČKOVÁ Kristýna</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>28-1-3_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>TRČKOVÁ Stela</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>28-2-3_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>TRECHA Jonáš</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>28-3-27_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>LIČMANOVÁ Adéla</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>29-1-4_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŠTACHOVÁ Aneta</Name>
+			<Team>Pozděchov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>29-2-4_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>LEBÁNEK Matyas</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>29-3-28_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>ŠOLC Michal</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>30-1-5_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>MARTINCOVÁ Adéla</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>30-2-5_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>VRZALA Dušan</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>30-3-29_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>KOKEŠ Václav Aron</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>31-1-6_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>TRECHOVÁ Amálie</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>31-2-6_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>BROSTÍK František</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>31-3-30_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>SOUKUP Jaromír</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>32-1-7_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>BORÁŇOVÁ Kristýna</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>32-2-7_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>TOMÁNEK Matěj</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>32-3-31_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>KALIVODOVÁ Anna Lotty</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>33-1-8_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŽÍLOVÁ Adriana</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>33-2-8_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>DOMINEC Ondřej</Name>
+			<Team>Šarovy</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>33-3-32_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>VÍTEK Kryštof</Name>
+			<Team>Provodov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>34-1-9_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>OBRTELOVÁ Marie</Name>
+			<Team>Chrastěšov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>34-2-9_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>ŠEVČÍK Patrik</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>34-3-33_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>SOUKUP Filip</Name>
+			<Team>Šarovy</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>35-1-10_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>LUKÁŠOVÁ Lucie</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>35-2-10_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>HRUŠKA Antonín</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>35-3-34_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>BAJZOVÁ Anna</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>36-1-11_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>STODŮLKOVÁ Magda</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>36-2-11_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>SOUKUP Šimon</Name>
+			<Team>Šarovy</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>36-3-35_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>HREHUŠ Ondřej</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>37-1-12_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŠŮSTKOVÁ Barbora</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>37-2-12_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>POPELKA Vít</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>37-3-36_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>SLAVÍK Tadeáš</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>38-1-13_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>CHYTILOVÁ Adriana</Name>
+			<Team>Hřivínův Újezd</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>38-2-13_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>MALÝ Matyáš</Name>
+			<Team>Chrastěšov</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>38-3-37_b-2</StartNr>
+			<Category>Nejmladší žáci do 8 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 3</Line>
+			<Name>JANÍKOVÁ Julie</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>39-1-14_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>KALIVODOVÁ Betty</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>39-2-14_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>MÁČALA Roman</Name>
+			<Team>Lutonina</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>40-1-15_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ZRNÍKOVÁ Denisa</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>40-2-15_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>VITA Maxmilián</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>41-1-16_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>AMBRUZOVÁ Johana</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>41-2-16_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>KOŠÁREK Jakub</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>42-1-17_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>VRUBLOVÁ Zuzana</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>42-2-17_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>SOUKUP Marek</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>43-1-18_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>KLIMKOVÁ Viktorie</Name>
+			<Team>Kvítkovice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>43-2-18_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>KOBYLÍK Robin</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>44-1-19_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>NEVAŘILOVÁ Klára</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>44-2-19_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>ČALA Robert</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>45-1-20_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>BÁRTÍKOVÁ Nikola</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>45-2-20_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>HRUBÝ Šimon</Name>
+			<Team>Pohořelice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>46-1-21_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ZRNÍKOVÁ Tereza</Name>
+			<Team>Jasenná</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>46-2-21_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>JURÁK Kryštof</Name>
+			<Team>Hřivínův Újezd</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>47-1-22_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>PATÁKOVÁ Nikola</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>47-2-22_b-2</StartNr>
+			<Category>Mladší chlapci do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 2</Line>
+			<Name>NEVAŘIL Matyáš</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>48-1-23_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>HANUSOVÁ Jozefa</Name>
+			<Team>Horní Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>49-1-24_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>DOLNÍKOVÁ Veronika</Name>
+			<Team>Zádveřice</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>50-1-25_č-2</StartNr>
+			<Category>Mladší dívky do 11 let</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line>Dráha 1</Line>
+			<Name>ŠOPÍKOVÁ Marie</Name>
+			<Team>Lhota</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass>
+			<StartNr>50-konec</StartNr>
+			<Category>+++++</Category>
+			<Try1>0</Try1>
+			<Try2>0</Try2>
+			<Line />
+			<Name>+++++</Name>
+			<Team>+++++</Team>
+			<Valid>false</Valid>
+			<Times>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+				<int>0</int>
+			</Times>
+			<Add1>0</Add1>
+			<Add2>0</Add2>
+			<CreationDate>0001-01-01T00:00:00</CreationDate>
+			<Order>0</Order>
+			<TextFormat>mss100</TextFormat>
+		</DataRecordClass>
+		<DataRecordClass><webRozbeh>51</webRozbeh><webPokus>1</webPokus><webStartNr>40_č</webStartNr><webDraha>1</webDraha><StartNr>51-1-40_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>BARCUCHOVÁ Karolína</Name><Team>Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>51</webRozbeh><webPokus>2</webPokus><webStartNr>41_č</webStartNr><webDraha>1</webDraha><StartNr>51-2-41_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>HAMŠÍKOVÁ Emily</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>51</webRozbeh><webPokus>3</webPokus><webStartNr>42_č</webStartNr><webDraha>1</webDraha><StartNr>51-3-42_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>ŠEBKOVÁ Anežka</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>52</webRozbeh><webPokus>1</webPokus><webStartNr>43_č</webStartNr><webDraha>1</webDraha><StartNr>52-1-43_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>FAJGAROVÁ Tereza</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>52</webRozbeh><webPokus>2</webPokus><webStartNr>44_č</webStartNr><webDraha>1</webDraha><StartNr>52-2-44_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>BOUCHALOVÁ Nikola</Name><Team>Salaš</Team></DataRecordClass><DataRecordClass><webRozbeh>52</webRozbeh><webPokus>3</webPokus><webStartNr>45_č</webStartNr><webDraha>1</webDraha><StartNr>52-3-45_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>BROSTÍKOVÁ Eliška</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>53</webRozbeh><webPokus>1</webPokus><webStartNr>46_č</webStartNr><webDraha>1</webDraha><StartNr>53-1-46_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>MACHOVÁ Jessica</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>53</webRozbeh><webPokus>2</webPokus><webStartNr>47_č</webStartNr><webDraha>1</webDraha><StartNr>53-2-47_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>ZRNÍKOVÁ Lucie</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>53</webRozbeh><webPokus>3</webPokus><webStartNr>48_č</webStartNr><webDraha>1</webDraha><StartNr>53-3-48_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>BLAHUŠOVÁ Aneta</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>54</webRozbeh><webPokus>1</webPokus><webStartNr>49_č</webStartNr><webDraha>1</webDraha><StartNr>54-1-49_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>PŘIKRYLOVÁ Anna Marie</Name><Team>Lutonina</Team></DataRecordClass><DataRecordClass><webRozbeh>54</webRozbeh><webPokus>2</webPokus><webStartNr>50_č</webStartNr><webDraha>1</webDraha><StartNr>54-2-50_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>BARTOŇOVÁ Monika</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>54</webRozbeh><webPokus>3</webPokus><webStartNr>51_č</webStartNr><webDraha>1</webDraha><StartNr>54-3-51_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>KRČKOVÁ Julie</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>55</webRozbeh><webPokus>1</webPokus><webStartNr>52_č</webStartNr><webDraha>1</webDraha><StartNr>55-1-52_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>ŠTRAITOVÁ Veronika</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>55</webRozbeh><webPokus>2</webPokus><webStartNr>53_č</webStartNr><webDraha>1</webDraha><StartNr>55-2-53_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>ČÍŽOVÁ Karolína</Name><Team>Lutonina</Team></DataRecordClass><DataRecordClass><webRozbeh>55</webRozbeh><webPokus>3</webPokus><webStartNr>54_č</webStartNr><webDraha>1</webDraha><StartNr>55-3-54_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>MIKULÁŠTÍKOVÁ Nela</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>56</webRozbeh><webPokus>1</webPokus><webStartNr>55_č</webStartNr><webDraha>1</webDraha><StartNr>56-1-55_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>DEBEFOVÁ Lucie</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>56</webRozbeh><webPokus>2</webPokus><webStartNr>56_č</webStartNr><webDraha>1</webDraha><StartNr>56-2-56_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>HASILOVÁ Štěpánka</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>56</webRozbeh><webPokus>3</webPokus><webStartNr>57_č</webStartNr><webDraha>1</webDraha><StartNr>56-3-57_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>MOSKALOVÁ Nina</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>57</webRozbeh><webPokus>1</webPokus><webStartNr>58_č</webStartNr><webDraha>1</webDraha><StartNr>57-1-58_č-1</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>KLAPILOVÁ Rozárie</Name><Team>Salaš</Team></DataRecordClass><DataRecordClass><webRozbeh>58</webRozbeh><webPokus>1</webPokus><webStartNr>40_č</webStartNr><webDraha>2</webDraha><StartNr>58-1-40_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>BARCUCHOVÁ Karolína</Name><Team>Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>58</webRozbeh><webPokus>2</webPokus><webStartNr>41_č</webStartNr><webDraha>2</webDraha><StartNr>58-2-41_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>HAMŠÍKOVÁ Emily</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>58</webRozbeh><webPokus>3</webPokus><webStartNr>42_č</webStartNr><webDraha>2</webDraha><StartNr>58-3-42_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>ŠEBKOVÁ Anežka</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>59</webRozbeh><webPokus>1</webPokus><webStartNr>43_č</webStartNr><webDraha>2</webDraha><StartNr>59-1-43_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>FAJGAROVÁ Tereza</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>59</webRozbeh><webPokus>2</webPokus><webStartNr>44_č</webStartNr><webDraha>2</webDraha><StartNr>59-2-44_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>BOUCHALOVÁ Nikola</Name><Team>Salaš</Team></DataRecordClass><DataRecordClass><webRozbeh>59</webRozbeh><webPokus>3</webPokus><webStartNr>45_č</webStartNr><webDraha>2</webDraha><StartNr>59-3-45_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>BROSTÍKOVÁ Eliška</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>60</webRozbeh><webPokus>1</webPokus><webStartNr>46_č</webStartNr><webDraha>2</webDraha><StartNr>60-1-46_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>MACHOVÁ Jessica</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>60</webRozbeh><webPokus>2</webPokus><webStartNr>47_č</webStartNr><webDraha>2</webDraha><StartNr>60-2-47_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>ZRNÍKOVÁ Lucie</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>60</webRozbeh><webPokus>3</webPokus><webStartNr>48_č</webStartNr><webDraha>2</webDraha><StartNr>60-3-48_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>BLAHUŠOVÁ Aneta</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>61</webRozbeh><webPokus>1</webPokus><webStartNr>49_č</webStartNr><webDraha>2</webDraha><StartNr>61-1-49_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>PŘIKRYLOVÁ Anna Marie</Name><Team>Lutonina</Team></DataRecordClass><DataRecordClass><webRozbeh>61</webRozbeh><webPokus>2</webPokus><webStartNr>50_č</webStartNr><webDraha>2</webDraha><StartNr>61-2-50_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>BARTOŇOVÁ Monika</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>61</webRozbeh><webPokus>3</webPokus><webStartNr>51_č</webStartNr><webDraha>2</webDraha><StartNr>61-3-51_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>KRČKOVÁ Julie</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>62</webRozbeh><webPokus>1</webPokus><webStartNr>52_č</webStartNr><webDraha>2</webDraha><StartNr>62-1-52_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>ŠTRAITOVÁ Veronika</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>62</webRozbeh><webPokus>2</webPokus><webStartNr>53_č</webStartNr><webDraha>2</webDraha><StartNr>62-2-53_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>ČÍŽOVÁ Karolína</Name><Team>Lutonina</Team></DataRecordClass><DataRecordClass><webRozbeh>62</webRozbeh><webPokus>3</webPokus><webStartNr>54_č</webStartNr><webDraha>2</webDraha><StartNr>62-3-54_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>MIKULÁŠTÍKOVÁ Nela</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>63</webRozbeh><webPokus>1</webPokus><webStartNr>55_č</webStartNr><webDraha>2</webDraha><StartNr>63-1-55_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>DEBEFOVÁ Lucie</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>63</webRozbeh><webPokus>2</webPokus><webStartNr>56_č</webStartNr><webDraha>2</webDraha><StartNr>63-2-56_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 2</Line><Name>HASILOVÁ Štěpánka</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>63</webRozbeh><webPokus>3</webPokus><webStartNr>57_č</webStartNr><webDraha>2</webDraha><StartNr>63-3-57_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 3</Line><Name>MOSKALOVÁ Nina</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>64</webRozbeh><webPokus>1</webPokus><webStartNr>58_č</webStartNr><webDraha>2</webDraha><StartNr>64-1-58_č-2</StartNr><Category>Nejstarší dívky do 15 let</Category><Line>Dráha 1</Line><Name>KLAPILOVÁ Rozárie</Name><Team>Salaš</Team></DataRecordClass><DataRecordClass><StartNr>64-konec</StartNr><Category>+++++</Category><Name>+++++</Name><Team>+++++</Team></DataRecordClass><DataRecordClass><webRozbeh>65</webRozbeh><webPokus>1</webPokus><webStartNr>40_b</webStartNr><webDraha>1</webDraha><StartNr>65-1-40_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>KARPIEL Tomáš</Name><Team>Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>65</webRozbeh><webPokus>2</webPokus><webStartNr>70_b</webStartNr><webDraha>1</webDraha><StartNr>65-2-70_b-1</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>ZRNÍK David</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>65</webRozbeh><webPokus>3</webPokus><webStartNr>70_č</webStartNr><webDraha>1</webDraha><StartNr>65-3-70_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>NOVOSADOVÁ Natálie</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>66</webRozbeh><webPokus>1</webPokus><webStartNr>41_b</webStartNr><webDraha>1</webDraha><StartNr>66-1-41_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>BĚLÍČEK Vlastimil</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>66</webRozbeh><webPokus>2</webPokus><webStartNr>71_b</webStartNr><webDraha>1</webDraha><StartNr>66-2-71_b-1</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>OSTŘANSKÝ Matyáš</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>66</webRozbeh><webPokus>3</webPokus><webStartNr>71_č</webStartNr><webDraha>1</webDraha><StartNr>66-3-71_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>PAVLIŠOVÁ Alžběta</Name><Team>Zádveřice</Team></DataRecordClass><DataRecordClass><webRozbeh>67</webRozbeh><webPokus>1</webPokus><webStartNr>42_b</webStartNr><webDraha>1</webDraha><StartNr>67-1-42_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>HROMADA Jakub</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>67</webRozbeh><webPokus>2</webPokus><webStartNr>72_b</webStartNr><webDraha>1</webDraha><StartNr>67-2-72_b-1</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>KOZEL Adam</Name><Team>Kvítkovice</Team></DataRecordClass><DataRecordClass><webRozbeh>67</webRozbeh><webPokus>3</webPokus><webStartNr>72_č</webStartNr><webDraha>1</webDraha><StartNr>67-3-72_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>ZVONČÁKOVÁ Lucie</Name><Team>Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>68</webRozbeh><webPokus>1</webPokus><webStartNr>43_b</webStartNr><webDraha>1</webDraha><StartNr>68-1-43_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>SVĚTLÍK Ondřej</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>68</webRozbeh><webPokus>2</webPokus><webStartNr>73_b</webStartNr><webDraha>1</webDraha><StartNr>68-2-73_b-1</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>KOVÁŘ Radek</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>68</webRozbeh><webPokus>3</webPokus><webStartNr>73_č</webStartNr><webDraha>1</webDraha><StartNr>68-3-73_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>TONKOVIČOVÁ Julie</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>69</webRozbeh><webPokus>1</webPokus><webStartNr>44_b</webStartNr><webDraha>1</webDraha><StartNr>69-1-44_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>HURTA Martin</Name><Team>Zádveřice</Team></DataRecordClass><DataRecordClass><webRozbeh>69</webRozbeh><webPokus>2</webPokus><webStartNr>74_b</webStartNr><webDraha>1</webDraha><StartNr>69-2-74_b-1</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>NĚMEČEK Jaroslav</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>69</webRozbeh><webPokus>3</webPokus><webStartNr>74_č</webStartNr><webDraha>1</webDraha><StartNr>69-3-74_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>HROMADOVÁ Lenka</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>70</webRozbeh><webPokus>1</webPokus><webStartNr>45_b</webStartNr><webDraha>1</webDraha><StartNr>70-1-45_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>KOVÁŘ Václav</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>70</webRozbeh><webPokus>2</webPokus><webStartNr>75_b</webStartNr><webDraha>1</webDraha><StartNr>70-2-75_b-1</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>SCHOVAJSA Patrik</Name><Team>Zádveřice</Team></DataRecordClass><DataRecordClass><webRozbeh>70</webRozbeh><webPokus>3</webPokus><webStartNr>75_č</webStartNr><webDraha>1</webDraha><StartNr>70-3-75_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>TRČKOVÁ Aneta</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>71</webRozbeh><webPokus>1</webPokus><webStartNr>46_b</webStartNr><webDraha>1</webDraha><StartNr>71-1-46_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>ŠTACH Adam</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>71</webRozbeh><webPokus>3</webPokus><webStartNr>76_č</webStartNr><webDraha>1</webDraha><StartNr>71-3-76_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JANDEKOVÁ Stella</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>72</webRozbeh><webPokus>1</webPokus><webStartNr>47_b</webStartNr><webDraha>1</webDraha><StartNr>72-1-47_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>OBRTEL Vilém</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>72</webRozbeh><webPokus>3</webPokus><webStartNr>77_č</webStartNr><webDraha>1</webDraha><StartNr>72-3-77_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>NOVOSADOVÁ Klára</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>73</webRozbeh><webPokus>1</webPokus><webStartNr>48_b</webStartNr><webDraha>1</webDraha><StartNr>73-1-48_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>JANKŮJ Martin</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>73</webRozbeh><webPokus>3</webPokus><webStartNr>78_č</webStartNr><webDraha>1</webDraha><StartNr>73-3-78_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>BROSTÍKOVÁ Gabriela</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>74</webRozbeh><webPokus>1</webPokus><webStartNr>49_b</webStartNr><webDraha>1</webDraha><StartNr>74-1-49_b-1</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>KAŠÍK Jan</Name><Team>Lutonina</Team></DataRecordClass><DataRecordClass><webRozbeh>74</webRozbeh><webPokus>3</webPokus><webStartNr>79_č</webStartNr><webDraha>1</webDraha><StartNr>74-3-79_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JANKŮJOVÁ Zuzana</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>75</webRozbeh><webPokus>3</webPokus><webStartNr>80_č</webStartNr><webDraha>1</webDraha><StartNr>75-3-80_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>ONDROVÁ Annabella</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>76</webRozbeh><webPokus>3</webPokus><webStartNr>81_č</webStartNr><webDraha>1</webDraha><StartNr>76-3-81_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>MARTINCOVÁ Nela</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>77</webRozbeh><webPokus>3</webPokus><webStartNr>82_č</webStartNr><webDraha>1</webDraha><StartNr>77-3-82_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>CHYTILOVÁ Anna</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>78</webRozbeh><webPokus>3</webPokus><webStartNr>83_č</webStartNr><webDraha>1</webDraha><StartNr>78-3-83_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>ŠŮSTKOVÁ Viktorie</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>79</webRozbeh><webPokus>3</webPokus><webStartNr>84_č</webStartNr><webDraha>1</webDraha><StartNr>79-3-84_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>HRUŠKOVÁ Jovana</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>80</webRozbeh><webPokus>3</webPokus><webStartNr>85_č</webStartNr><webDraha>1</webDraha><StartNr>80-3-85_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>KOLAŘÍKOVÁ Rozálie</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>81</webRozbeh><webPokus>3</webPokus><webStartNr>86_č</webStartNr><webDraha>1</webDraha><StartNr>81-3-86_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JUŘÍKOVÁ Adéla</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>82</webRozbeh><webPokus>3</webPokus><webStartNr>87_č</webStartNr><webDraha>1</webDraha><StartNr>82-3-87_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>BORÁŇOVÁ Nikola</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>83</webRozbeh><webPokus>3</webPokus><webStartNr>88_č</webStartNr><webDraha>1</webDraha><StartNr>83-3-88_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>CHYTILOVÁ Valérie</Name><Team>Hřivínův Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>84</webRozbeh><webPokus>3</webPokus><webStartNr>89_č</webStartNr><webDraha>1</webDraha><StartNr>84-3-89_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>FEJTOVÁ Natálie</Name><Team>Šarovy</Team></DataRecordClass><DataRecordClass><webRozbeh>85</webRozbeh><webPokus>3</webPokus><webStartNr>90_č</webStartNr><webDraha>1</webDraha><StartNr>85-3-90_č-1</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JUŘÍKOVÁ Amálie</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>86</webRozbeh><webPokus>1</webPokus><webStartNr>40_b</webStartNr><webDraha>2</webDraha><StartNr>86-1-40_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>KARPIEL Tomáš</Name><Team>Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>86</webRozbeh><webPokus>2</webPokus><webStartNr>70_b</webStartNr><webDraha>2</webDraha><StartNr>86-2-70_b-2</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>ZRNÍK David</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>86</webRozbeh><webPokus>3</webPokus><webStartNr>70_č</webStartNr><webDraha>2</webDraha><StartNr>86-3-70_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>NOVOSADOVÁ Natálie</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>87</webRozbeh><webPokus>1</webPokus><webStartNr>41_b</webStartNr><webDraha>2</webDraha><StartNr>87-1-41_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>BĚLÍČEK Vlastimil</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>87</webRozbeh><webPokus>2</webPokus><webStartNr>71_b</webStartNr><webDraha>2</webDraha><StartNr>87-2-71_b-2</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>OSTŘANSKÝ Matyáš</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>87</webRozbeh><webPokus>3</webPokus><webStartNr>71_č</webStartNr><webDraha>2</webDraha><StartNr>87-3-71_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>PAVLIŠOVÁ Alžběta</Name><Team>Zádveřice</Team></DataRecordClass><DataRecordClass><webRozbeh>88</webRozbeh><webPokus>1</webPokus><webStartNr>42_b</webStartNr><webDraha>2</webDraha><StartNr>88-1-42_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>HROMADA Jakub</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>88</webRozbeh><webPokus>2</webPokus><webStartNr>72_b</webStartNr><webDraha>2</webDraha><StartNr>88-2-72_b-2</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>KOZEL Adam</Name><Team>Kvítkovice</Team></DataRecordClass><DataRecordClass><webRozbeh>88</webRozbeh><webPokus>3</webPokus><webStartNr>72_č</webStartNr><webDraha>2</webDraha><StartNr>88-3-72_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>ZVONČÁKOVÁ Lucie</Name><Team>Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>89</webRozbeh><webPokus>1</webPokus><webStartNr>43_b</webStartNr><webDraha>2</webDraha><StartNr>89-1-43_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>SVĚTLÍK Ondřej</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>89</webRozbeh><webPokus>2</webPokus><webStartNr>73_b</webStartNr><webDraha>2</webDraha><StartNr>89-2-73_b-2</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>KOVÁŘ Radek</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>89</webRozbeh><webPokus>3</webPokus><webStartNr>73_č</webStartNr><webDraha>2</webDraha><StartNr>89-3-73_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>TONKOVIČOVÁ Julie</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>90</webRozbeh><webPokus>1</webPokus><webStartNr>44_b</webStartNr><webDraha>2</webDraha><StartNr>90-1-44_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>HURTA Martin</Name><Team>Zádveřice</Team></DataRecordClass><DataRecordClass><webRozbeh>90</webRozbeh><webPokus>2</webPokus><webStartNr>74_b</webStartNr><webDraha>2</webDraha><StartNr>90-2-74_b-2</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>NĚMEČEK Jaroslav</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>90</webRozbeh><webPokus>3</webPokus><webStartNr>74_č</webStartNr><webDraha>2</webDraha><StartNr>90-3-74_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>HROMADOVÁ Lenka</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>91</webRozbeh><webPokus>1</webPokus><webStartNr>45_b</webStartNr><webDraha>2</webDraha><StartNr>91-1-45_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>KOVÁŘ Václav</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>91</webRozbeh><webPokus>2</webPokus><webStartNr>75_b</webStartNr><webDraha>2</webDraha><StartNr>91-2-75_b-2</StartNr><Category>Starší chlapci do 13 let</Category><Line>Dráha 2</Line><Name>SCHOVAJSA Patrik</Name><Team>Zádveřice</Team></DataRecordClass><DataRecordClass><webRozbeh>91</webRozbeh><webPokus>3</webPokus><webStartNr>75_č</webStartNr><webDraha>2</webDraha><StartNr>91-3-75_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>TRČKOVÁ Aneta</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>92</webRozbeh><webPokus>1</webPokus><webStartNr>46_b</webStartNr><webDraha>2</webDraha><StartNr>92-1-46_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>ŠTACH Adam</Name><Team>Pozděchov</Team></DataRecordClass><DataRecordClass><webRozbeh>92</webRozbeh><webPokus>3</webPokus><webStartNr>76_č</webStartNr><webDraha>2</webDraha><StartNr>92-3-76_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JANDEKOVÁ Stella</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>93</webRozbeh><webPokus>1</webPokus><webStartNr>47_b</webStartNr><webDraha>2</webDraha><StartNr>93-1-47_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>OBRTEL Vilém</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>93</webRozbeh><webPokus>3</webPokus><webStartNr>77_č</webStartNr><webDraha>2</webDraha><StartNr>93-3-77_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>NOVOSADOVÁ Klára</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>94</webRozbeh><webPokus>1</webPokus><webStartNr>48_b</webStartNr><webDraha>2</webDraha><StartNr>94-1-48_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>JANKŮJ Martin</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>94</webRozbeh><webPokus>3</webPokus><webStartNr>78_č</webStartNr><webDraha>2</webDraha><StartNr>94-3-78_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>BROSTÍKOVÁ Gabriela</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>95</webRozbeh><webPokus>1</webPokus><webStartNr>49_b</webStartNr><webDraha>2</webDraha><StartNr>95-1-49_b-2</StartNr><Category>Nejstarší chlapci do 15 let</Category><Line>Dráha 1</Line><Name>KAŠÍK Jan</Name><Team>Lutonina</Team></DataRecordClass><DataRecordClass><webRozbeh>95</webRozbeh><webPokus>3</webPokus><webStartNr>79_č</webStartNr><webDraha>2</webDraha><StartNr>95-3-79_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JANKŮJOVÁ Zuzana</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>96</webRozbeh><webPokus>3</webPokus><webStartNr>80_č</webStartNr><webDraha>2</webDraha><StartNr>96-3-80_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>ONDROVÁ Annabella</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>97</webRozbeh><webPokus>3</webPokus><webStartNr>81_č</webStartNr><webDraha>2</webDraha><StartNr>97-3-81_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>MARTINCOVÁ Nela</Name><Team>Jasenná</Team></DataRecordClass><DataRecordClass><webRozbeh>98</webRozbeh><webPokus>3</webPokus><webStartNr>82_č</webStartNr><webDraha>2</webDraha><StartNr>98-3-82_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>CHYTILOVÁ Anna</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>99</webRozbeh><webPokus>3</webPokus><webStartNr>83_č</webStartNr><webDraha>2</webDraha><StartNr>99-3-83_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>ŠŮSTKOVÁ Viktorie</Name><Team>Horní Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>100</webRozbeh><webPokus>3</webPokus><webStartNr>84_č</webStartNr><webDraha>2</webDraha><StartNr>100-3-84_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>HRUŠKOVÁ Jovana</Name><Team>Pohořelice</Team></DataRecordClass><DataRecordClass><webRozbeh>101</webRozbeh><webPokus>3</webPokus><webStartNr>85_č</webStartNr><webDraha>2</webDraha><StartNr>101-3-85_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>KOLAŘÍKOVÁ Rozálie</Name><Team>Lhota</Team></DataRecordClass><DataRecordClass><webRozbeh>102</webRozbeh><webPokus>3</webPokus><webStartNr>86_č</webStartNr><webDraha>2</webDraha><StartNr>102-3-86_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JUŘÍKOVÁ Adéla</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><webRozbeh>103</webRozbeh><webPokus>3</webPokus><webStartNr>87_č</webStartNr><webDraha>2</webDraha><StartNr>103-3-87_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>BORÁŇOVÁ Nikola</Name><Team>Vizovice</Team></DataRecordClass><DataRecordClass><webRozbeh>104</webRozbeh><webPokus>3</webPokus><webStartNr>88_č</webStartNr><webDraha>2</webDraha><StartNr>104-3-88_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>CHYTILOVÁ Valérie</Name><Team>Hřivínův Újezd</Team></DataRecordClass><DataRecordClass><webRozbeh>105</webRozbeh><webPokus>3</webPokus><webStartNr>89_č</webStartNr><webDraha>2</webDraha><StartNr>105-3-89_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>FEJTOVÁ Natálie</Name><Team>Šarovy</Team></DataRecordClass><DataRecordClass><webRozbeh>106</webRozbeh><webPokus>3</webPokus><webStartNr>90_č</webStartNr><webDraha>2</webDraha><StartNr>106-3-90_č-2</StartNr><Category>Starší dívky do 13 let</Category><Line>Dráha 3</Line><Name>JUŘÍKOVÁ Amálie</Name><Team>Chrastěšov</Team></DataRecordClass><DataRecordClass><StartNr>106-konec</StartNr><Category>+++++</Category><Name>+++++</Name><Team>+++++</Team></DataRecordClass></Vysledky>
