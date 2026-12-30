@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
-      <Order>7</Order>
+      <Order>6</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -510,7 +510,7 @@
     <DataRecordClass>
       <StartNr>9-2-9_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
-      <Try1>2050</Try1>
+      <Try1>-2050</Try1>
       <Try2>0</Try2>
       <Line>Dráha 2</Line>
       <Name>ŠEVČÍK Patrik</Name>
@@ -525,8 +525,9 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T17:03:06.1415145+01:00</CreationDate>
-      <Order>6</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>chybný start</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>9-3-33_b-1</StartNr>
