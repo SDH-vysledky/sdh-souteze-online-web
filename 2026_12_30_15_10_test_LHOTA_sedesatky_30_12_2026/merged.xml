@@ -17,7 +17,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:24.8317107+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>4</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -38,7 +38,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:25.2571447+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>4</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -59,7 +59,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:11:25.6543309+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -80,7 +80,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:12:38.1731776+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -123,7 +123,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:12:39.7255909+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -166,7 +166,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:13:13.9468681+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -187,7 +187,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:13:14.734861+01:00</CreationDate>
-      <Order>4</Order>
+      <Order>5</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -208,7 +208,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:14:02.5560398+01:00</CreationDate>
-      <Order>2</Order>
+      <Order>3</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -229,7 +229,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:14:03.064343+01:00</CreationDate>
-      <Order>1</Order>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -250,7 +250,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:14:03.6051091+01:00</CreationDate>
-      <Order>3</Order>
+      <Order>4</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -271,7 +271,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:14:23.4009263+01:00</CreationDate>
-      <Order>4</Order>
+      <Order>5</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
@@ -321,28 +321,28 @@
     <DataRecordClass>
       <StartNr>6-1-6_č-1</StartNr>
       <Category>Mladší dívky do 11 let</Category>
-      <Try1>0</Try1>
+      <Try1>890</Try1>
       <Try2>0</Try2>
       <Line>Dráha 1</Line>
       <Name>TRECHOVÁ Amálie</Name>
       <Team>Zádveřice</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
+        <int>890</int>
         <int>0</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T15:14:48.8235264+01:00</CreationDate>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>6-2-6_b-1</StartNr>
       <Category>Mladší chlapci do 11 let</Category>
-      <Try1>0</Try1>
+      <Try1>1760</Try1>
       <Try2>0</Try2>
       <Line>Dráha 2</Line>
       <Name>BROSTÍK František</Name>
@@ -350,20 +350,20 @@
       <Valid>false</Valid>
       <Times>
         <int>0</int>
-        <int>0</int>
+        <int>1760</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T15:14:49.3144896+01:00</CreationDate>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>6-3-30_b-1</StartNr>
       <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>0</Try1>
+      <Try1>1380</Try1>
       <Try2>0</Try2>
       <Line>Dráha 3</Line>
       <Name>SOUKUP Jaromír</Name>
@@ -372,13 +372,13 @@
       <Times>
         <int>0</int>
         <int>0</int>
-        <int>0</int>
+        <int>1380</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T15:14:49.8601447+01:00</CreationDate>
+      <Order>1</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
