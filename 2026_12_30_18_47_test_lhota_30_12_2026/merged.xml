@@ -135,7 +135,7 @@
     <DataRecordClass>
       <StartNr>8</StartNr>
       <Category>muži</Category>
-      <Try1>3560</Try1>
+      <Try1>-3560</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Vřesovice</Name>
@@ -150,7 +150,7 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T19:00:34.8914524+01:00</CreationDate>
-      <Order>5</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
