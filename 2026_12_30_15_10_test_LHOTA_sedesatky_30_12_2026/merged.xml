@@ -294,11 +294,12 @@
       <CreationDate>2026-12-30T15:14:24.5230033+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>nespojené koncovky</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>5-3-29_b-1</StartNr>
       <Category>Nejmladší žáci do 8 let</Category>
-      <Try1>3420</Try1>
+      <Try1>-3420</Try1>
       <Try2>0</Try2>
       <Line>Dráha 3</Line>
       <Name>KOKEŠ Václav Aron</Name>
@@ -313,8 +314,9 @@
       <Add1>0</Add1>
       <Add2>0</Add2>
       <CreationDate>2026-12-30T15:14:25.0085414+01:00</CreationDate>
-      <Order>5</Order>
+      <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>seskočení před ohraňující čáru</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>6-1-6_č-1</StartNr>
