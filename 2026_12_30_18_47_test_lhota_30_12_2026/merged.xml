@@ -47,22 +47,22 @@
     <DataRecordClass>
       <StartNr>3</StartNr>
       <Category>muži</Category>
-      <Try1>0</Try1>
+      <Try1>3110</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Kněžpole B</Name>
       <Team>UH</Team>
       <Valid>false</Valid>
       <Times>
-        <int>0</int>
-        <int>0</int>
+        <int>3110</int>
+        <int>2670</int>
         <int>0</int>
         <int>0</int>
       </Times>
       <Add1>0</Add1>
       <Add2>0</Add2>
-      <CreationDate>0001-01-01T00:00:00</CreationDate>
-      <Order>0</Order>
+      <CreationDate>2026-12-30T18:56:38.737334+01:00</CreationDate>
+      <Order>2</Order>
       <TextFormat>mss100</TextFormat>
     </DataRecordClass>
     <DataRecordClass>
