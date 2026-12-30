@@ -135,7 +135,7 @@
     <DataRecordClass>
       <StartNr>8</StartNr>
       <Category>muži</Category>
-      <Try1>-3560</Try1>
+      <Try1>-599999</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
       <Name>Vřesovice</Name>
@@ -152,6 +152,7 @@
       <CreationDate>2026-12-30T19:00:34.8914524+01:00</CreationDate>
       <Order>0</Order>
       <TextFormat>mss100</TextFormat>
+      <Hodnoceni1>Nesportovní chování</Hodnoceni1>
     </DataRecordClass>
     <DataRecordClass>
       <StartNr>9</StartNr>
