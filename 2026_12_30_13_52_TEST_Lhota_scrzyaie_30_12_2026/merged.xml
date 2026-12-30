@@ -196,8 +196,8 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Pitín</Name>
-      <Team>UH</Team>
+      <Name>Lipová B</Name>
+      <Team>ZL</Team>
       <Valid>false</Valid>
       <Times>
         <int>0</int>
@@ -259,8 +259,8 @@
       <Try1>0</Try1>
       <Try2>0</Try2>
       <Line>Útok (1+2)</Line>
-      <Name>Lipová B</Name>
-      <Team>ZL</Team>
+      <Name>Pitín</Name>
+      <Team>UH</Team>
       <Valid>false</Valid>
       <Times>
         <int>0</int>
